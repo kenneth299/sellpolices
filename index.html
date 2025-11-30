@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rofront | Soumettre et vendre vos polices</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href='https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap'
+        rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap'
+        rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<style>
+    p,
+    li,
+    a,
+    body {
+        font-family: 'Inter', sans-serif;
+    }
+
+
+    h1,
+    h2,
+    h3,
+    .brand {
+        font-family: 'Bricolage Grotesque', sans-serif;
+    }
+
+
+
+    .float-element {
+        animation: float 6s ease-in-out infinite;
+    }
+
+    @keyframes float {
+
+        0%,
+        100% {
+            transform: translateY(5px);
+        }
+
+        50% {
+            transform: translateY(-20px);
+        }
+    }
+</style>
+
+<body class="bg-[#0a0f15]">
+
+    <nav class="w-full h-16 xl:h-20 border-b border-gray-900 flex items-center justify-center">
+        <div class=" w-11/12 h-10 flex justify-between items-center gap-5">
+            <div class="w-1/6 h-full flex justify-between items-center">
+                <a href="" class="text-[#00f3c0] text-3xl flex items-center font-bold brand">Rofront</a>
+            </div>
+
+            <div class="hidden lg:flex w-2/4 text-center h-full flex justify-start items-center gap-5 relative">
+                <ul class="flex items-center justify-end text-white text-base gap-7 w-full">
+                    <li><a class="hover:text-[#00f3c0] transition duration-300" href="index.html">Acceuil</a></li>
+                    <li><a class="hover:text-[#00f3c0] transition duration-300" href="soummettre.html">Soummettre</a>
+                    </li>
+                    <li><a class="hover:text-[#00f3c0] transition duration-300" href="polices.html">Polices</a></li>
+                    <li><a class="hover:text-[#00f3c0] transition duration-300" href="blog.html">Blog</a></li>
+                    <li><a class="hover:text-[#00f3c0] transition duration-300" href="outils.html">Outils</a></li>
+                </ul>
+            </div>
+            <div class="hidden lg:flex w-1/4 h-full flex justify-center gap-6 items-center">
+                <ul class="text-white text-base">
+                    <li><a class="hover:text-[#00f3c0] transition duration-300" href="register.html">Incription</a></li>
+                </ul>
+                <a href="login.html" type="button"
+                    class="py-2 px-6 rounded-2xl text-base text-[#00f3c0] border border-[#00f3c0] flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 25 24"
+                        transform="rotate(0 0 0)">
+                        <path fill="currentColor" clip-rule="evenodd"
+                            d="M12.0233 2C9.62385 2 7.67871 3.94514 7.67871 6.34459C7.67871 8.74404 9.62385 10.6892 12.0233 10.6892C14.4228 10.6892 16.3679 8.74404 16.3679 6.34459C16.3679 3.94514 14.4228 2 12.0233 2ZM9.17871 6.34459C9.17871 4.77357 10.4523 3.5 12.0233 3.5C13.5943 3.5 14.8679 4.77357 14.8679 6.34459C14.8679 7.91562 13.5943 9.18918 12.0233 9.18918C10.4523 9.18918 9.17871 7.91562 9.17871 6.34459Z">
+                        </path>
+                        <path fill="currentColor"
+                            d="M9.02344 12.1895C6.12394 12.1895 3.77344 14.54 3.77344 17.4395V19.4395C3.77344 19.8537 4.10922 20.1895 4.52344 20.1895C4.93765 20.1895 5.27344 19.8537 5.27344 19.4395V17.4395C5.27344 15.3684 6.95237 13.6895 9.02344 13.6895H15.0234C17.0945 13.6895 18.7734 15.3684 18.7734 17.4395V19.4395C18.7734 19.8537 19.1092 20.1895 19.5234 20.1895C19.9377 20.1895 20.2734 19.8537 20.2734 19.4395V17.4395C20.2734 14.54 17.9229 12.1895 15.0234 12.1895H9.02344Z">
+                        </path>
+                    </svg>
+                    Compte
+                </a>
+            </div>
+            <div class="lg:hidden flex w-auto justify-end items-center text-white">
+                <a href="auth" type="button"
+                    class="py-1 px-4 rounded-2xl text-base text-[#00f3c0] flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" viewBox="0 0 25 24"
+                        transform="rotate(0 0 0)">
+                        <path fill="currentColor" clip-rule="evenodd"
+                            d="M12.0233 2C9.62385 2 7.67871 3.94514 7.67871 6.34459C7.67871 8.74404 9.62385 10.6892 12.0233 10.6892C14.4228 10.6892 16.3679 8.74404 16.3679 6.34459C16.3679 3.94514 14.4228 2 12.0233 2ZM9.17871 6.34459C9.17871 4.77357 10.4523 3.5 12.0233 3.5C13.5943 3.5 14.8679 4.77357 14.8679 6.34459C14.8679 7.91562 13.5943 9.18918 12.0233 9.18918C10.4523 9.18918 9.17871 7.91562 9.17871 6.34459Z">
+                        </path>
+                        <path fill="currentColor"
+                            d="M9.02344 12.1895C6.12394 12.1895 3.77344 14.54 3.77344 17.4395V19.4395C3.77344 19.8537 4.10922 20.1895 4.52344 20.1895C4.93765 20.1895 5.27344 19.8537 5.27344 19.4395V17.4395C5.27344 15.3684 6.95237 13.6895 9.02344 13.6895H15.0234C17.0945 13.6895 18.7734 15.3684 18.7734 17.4395V19.4395C18.7734 19.8537 19.1092 20.1895 19.5234 20.1895C19.9377 20.1895 20.2734 19.8537 20.2734 19.4395V17.4395C20.2734 14.54 17.9229 12.1895 15.0234 12.1895H9.02344Z">
+                        </path>
+                    </svg>
+                </a>
+                <button class="p-2 flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 639.9 639.9"
+                        class="w-6 h-6 text-white  hover:text-[#00f3c0] transition duration-30">
+                        <path fill="currentColor"
+                            d="M136.6,273.2a208.9,208.9,0,0,1-47.9-5.5A111.6,111.6,0,0,1,5.5,184.5a212.3,212.3,0,0,1,0-95.8A112,112,0,0,1,88.7,5.5a212.3,212.3,0,0,1,95.8,0,111.6,111.6,0,0,1,83.2,83.2,209.5,209.5,0,0,1,0,95.8,111.2,111.2,0,0,1-83.2,83.2A208.3,208.3,0,0,1,136.6,273.2ZM29.9,94.4l24.3,5.7a160.7,160.7,0,0,0,0,73A61.1,61.1,0,0,0,100.1,219a160.7,160.7,0,0,0,73,0A60.8,60.8,0,0,0,219,173.1a160.7,160.7,0,0,0,0-73,61.1,61.1,0,0,0-45.9-45.9,160.7,160.7,0,0,0-73,0,61.4,61.4,0,0,0-45.9,45.9Z">
+                        </path>
+                        <path fill="currentColor"
+                            d="M136.6,639.9a208.9,208.9,0,0,1-47.9-5.5A112,112,0,0,1,5.5,551.2a212.3,212.3,0,0,1,0-95.8,111.6,111.6,0,0,1,83.2-83.2,209.5,209.5,0,0,1,95.8,0,111.2,111.2,0,0,1,83.2,83.2,209.5,209.5,0,0,1,0,95.8,111.6,111.6,0,0,1-83.2,83.2A208.3,208.3,0,0,1,136.6,639.9Z">
+                        </path>
+                        <path fill="currentColor"
+                            d="M503.3,273.2a208.3,208.3,0,0,1-47.9-5.5,111.2,111.2,0,0,1-83.2-83.2,209.5,209.5,0,0,1,0-95.8h0A111.6,111.6,0,0,1,455.4,5.5a212.3,212.3,0,0,1,95.8,0,112,112,0,0,1,83.2,83.2,212.3,212.3,0,0,1,0,95.8,111.6,111.6,0,0,1-83.2,83.2A208.9,208.9,0,0,1,503.3,273.2Z">
+                        </path>
+                        <path fill="currentColor"
+                            d="M503.3,639.9a208.3,208.3,0,0,1-47.9-5.5,111.6,111.6,0,0,1-83.2-83.2,209.5,209.5,0,0,1,0-95.8h0a111.2,111.2,0,0,1,83.2-83.2,209.5,209.5,0,0,1,95.8,0,111.6,111.6,0,0,1,83.2,83.2,212.3,212.3,0,0,1,0,95.8,112,112,0,0,1-83.2,83.2A208.9,208.9,0,0,1,503.3,639.9Z">
+                        </path>
+                    </svg>
+                </button>
+            </div>
+
+        </div>
+    </nav>
+
+    <div class="mx-auto w-11/12 xl:w-9/12 lg:mt-20 mt-10 h-auto relative">
+
+        <div class="flex flex-col items-center text-center">
+
+            <div class="absolute top-0 left-0 float-element">
+                <div class="bg-white/50 px-3 py-2 rounded-full shadow-lg relative backdrop-blur-sm">
+                    <i class="fas fa-font text-[#00f3c0] text-xl"></i>
+                </div>
+            </div>
+
+            <div class="absolute top-0 right-0 float-element">
+                <div class="bg-white/50 px-3 py-2 rounded-full shadow-lg relative backdrop-blur-sm">
+                    <i class="fas fa-pen-nib text-[#00f3c0] text-xl"></i>
+                </div>
+            </div>
+
+            <div class="absolute top-60 left-20 float-element">
+                <div class="bg-white/50 px-3 py-2 rounded-full shadow-lg relative backdrop-blur-sm">
+                    <i class="fas fa-brush text-[#00f3c0] text-xl"></i>
+                </div>
+            </div>
+
+            <div class="absolute top-60 right-20 float-element">
+                <div class="bg-white/50 px-3 py-2 rounded-full shadow-lg relative backdrop-blur-sm">
+                    <i class="fas fa-globe text-[#00f3c0] text-xl"></i>
+                </div>
+            </div>
+
+
+            <!-- Titre avec soulignement SVG -->
+            <div class="mb-5 md:mb-5 z-10">
+                <h2 class="text-3xl md:text-5xl font-bold leading-tight text-white text-center max-w-2xl xl:max-w-4xl">
+                    <span class="text-[#00f3c0]">Boostez vos
+                        projets avec des polices </span>
+                    uniques créées par des designers d’Afrique et d’ailleurs.
+                </h2>
+            </div>
+
+            <!-- Sous-titre -->
+            <div class="mb-10 max-w-lg xl:max-w-2xl z-10">
+                <p class="text-base text-white md:text-xl">
+                    Découvrez, achetez et vendez des typographies professionnelles en quelques clics.
+                    Rofront vous offre une marketplace intuitive pour donner vie à votre style.
+                </p>
+            </div>
+
+            <!-- Call-to-action buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 mb-16">
+                <a href="inscription.html">
+                    <button
+                        class="px-5 py-2 bg-transparent border-2 border-[#00f3c0] text-[#00f3c0] rounded-2xl font-medium hover:text-black hover:bg-[#00f3c0] transition duration-300">
+                        Déposer une création
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                </a>
+                <button
+                    class="px-5 py-2 bg-white text-gray-800 border border-gray-300 rounded-2xl font-medium hover:bg-gray-50 transition duration-300 flex items-center gap-2">
+                    <i class="fas fa-compass"></i>
+                    Partager ma police
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <section class="w-full h-auto items-center justify-center flex">
+        <div class="w-11/12 md:w-8/12 h-[450px] shadow-md bg-[#00f3c0] rounded-2xl overflow-hidden">
+            <img src="" alt="preview/dashboard/rofront/sell" class="w-full h-full object-cover">
+        </div>
+    </section>
+
+    <!-- <section class=" mt-14 bg-gradient-to-br from-[#00f3c0]/20 to-transparent w-full max-w-6xl py-14 flex-col items-center justify-center rounded-2xl mx-auto shadow-2xl">
+        <div class="text-center max-w-4xl mx-auto px-4">
+            <p class="text-sm md:text-lg text-blue-100 text-center mb-4 font-semibold uppercase">POUR ÉCOLES, COLLÈGES
+                ET LYCÉES
+            </p>
+        </div>
+        <div class="text-center max-w-4xl mx-auto px-4">
+            <h1 class="text-2xl md:text-5xl font-bold text-center text-white mb-4 title-gradient" data-aos="fade-down"
+                data-aos-delay="100" data-aos-duration="1000">Toutes les
+                fonctionnalités pour une gestion scolaire simplifiée.</h1>
+            <p class="text-base md:text-lg text-gray-400 max-w-2xl mx-auto mt-6">Importez, saisissez, calculez — Skoleo
+                s'occupe du reste.</p>
+        </div>
+    </section> -->
+
+    <section class="w-full h-auto flex items-center justify-center py-14">
+        <div class="xl:w-10/12 w-11/12 flex items-center justify-center flex-col">
+
+            <!-- Badge -->
+            <span class="rounded-full px-5 py-1 bg-white text-base text-[#00f3c0]">
+                Notre Différence
+            </span>
+
+            <!-- Title -->
+            <div class="flex-col flex items-center justify-center text-center mt-7 max-w-4xl">
+                <h2 class="text-3xl md:text-5xl text-[#00f3c0]" data-aos="fade-down" data-aos-delay="100">
+                    La première marketplace africaine dédiée aux polices typographiques
+                </h2>
+            </div>
+
+            <!-- Subtitle -->
+            <div class="flex-col flex items-center justify-center text-center mt-7 max-w-2xl">
+                <p class="text-white">
+                    Nous mettons en valeur les créateurs de polices africains et offrons aux professionnels
+                    un accès simple à des typographies modernes, authentiques et prêtes à l'emploi.
+                </p>
+            </div>
+
+            <!-- 4 Items -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
+
+                <!-- Item 1 -->
+                <div class="p-6 rounded-2xl bg-gray-900">
+                    <div class="w-12 h-12 text-4xl flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-globe text-[#00f3c0]"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2 text-[#00f3c0]"> Visibilité pour les créateurs</h3>
+                    <p class="text-white text-sm">
+                        Votre police n'est plus invisible. Nous mettons en avant vos créations auprès
+                        d'une audience internationale.
+                    </p>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="p-6 rounded-2xl bg-gray-900">
+                    <div class="w-12 h-12 text-4xl flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-bolt text-[#00f3c0]"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2 text-[#00f3c0]"> Soumission simple & rapide</h3>
+                    <p class="text-white text-sm ">
+                        Téléversez votre police, ajoutez vos informations, et publiez-la en quelques minutes.
+                    </p>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="p-6 rounded-2xl bg-gray-900">
+                    <div class="w-12 h-12 text-4xl flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-cart-shopping text-[#00f3c0]"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2 text-[#00f3c0]"> Marketplace transparente</h3>
+                    <p class="text-white text-sm ">
+                        Un espace clair pour vendre, partager ou proposer vos polices
+                        selon vos conditions (payant ou gratuit).
+                    </p>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="p-6 rounded-2xl bg-gray-900">
+                    <div class="w-12 h-12 text-4xl flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-wallet text-[#00f3c0]"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2 text-[#00f3c0]"> Revenus instantanés</h3>
+                    <p class="text-white text-sm ">
+                        Recevez vos revenus via Mobile Money, cartes bancaires ou comptes
+                        bancaires grâce à FedaPay.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-gray-900">
+                    <div class="w-12 h-12 text-4xl flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-lock text-[#00f3c0]"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2 text-[#00f3c0]"> Sécurité</h3>
+                    <p class="text-white text-sm ">
+                        Nous verions les informations liées aux differentes polices soumis avant de la rendre
+                        accessible.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <section class="py-12 md:py-24 flex justify-center align-center">
+        <div class="xl:w-10/12 w-full px-4 xl:flex justify-center gap-24 space-y-10 md:space-y-0">
+            
+            <div class="lg:w-1/3 xl:w-1/3">
+                <div class="flex items-center gap-8 py-2" data-aos="fade-right" data-aos-delay="100"
+                    data-aos-duration="1000">
+                    <span
+                        class="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full bg-[#00f3c0] font-medium text-lg text-black">01</span>
+                    <hr class="border-line w-20 border-t border-[#e6e6e6]">
+                    <span class="rounded-full px-5 py-1 bg-black text-lg text-white"> Impact Réel</span>
+                </div>
+                <div
+                    class="w-full h-96 border border-[#00f3c0] mt-4 rounded-2xl bg-gradient-to-br from-[#00f3c0]/20 to-transparent">
+                    
+                </div>
+            </div>
+
+      
+            <div class="lg:w-2/3 xl:w-7/12">
+                <div class="flex flex-col gap-9">
+                   
+                    <div class="flex flex-col gap-6" data-aos="fade-up" data-aos-delay="100">
+                        <h2 class="text-3xl md:text-5xl text-[#00f3c0]">L'excellence artisanale, l'innovation digitale
+                        </h2>
+                        <p class="text-lg text-white">Chez Fred Sympoz, nous fusionnons savoir-faire manuel,
+                            précision
+                            technique et développement personnel pour des
+                            résultats qui transcendent les attentes.</p>
+                    </div>
+
+                 
+                    <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+                       
+                        <div class="border-t border-gray-200 pt-9" data-aos="fade-up" data-aos-delay="200">
+                            <div class="flex flex-col gap-4">
+                                <h2 class="text-4xl font-bold text-[#00f3c0]">
+                                    <span class="count" data-target="250">250</span>+
+                                </h2>
+                                <p class="text-white">Projets de menuiserie réalisés sur-mesure</p>
+                            </div>
+                        </div>
+
+                       
+                        <div class="border-t border-gray-200 pt-9" data-aos="fade-up" data-aos-delay="300">
+                            <div class="flex flex-col gap-4">
+                                <h2 class="text-4xl font-bold text-[#00f3c0]">
+                                    <span class="count" data-target="5000">5000</span>+
+                                </h2>
+                                <p class="text-white">Produits imprimés livrés avec excellence</p>
+                            </div>
+                        </div>
+
+                       
+                        <div class="border-t border-gray-200 pt-9" data-aos="fade-up" data-aos-delay="400">
+                            <div class="flex flex-col gap-4">
+                                <h2 class="text-4xl font-bold text-[#00f3c0]">
+                                    <span class="count" data-target="100">100</span>+
+                                </h2>
+                                <p class="text-white">Entrepreneurs accompagnés vers le succès</p>
+                            </div>
+                        </div>
+                    </div>
+
+                   
+                    <a href="inscription.html">
+                        <button
+                            class="px-5 py-2 bg-transparent border-2 border-[#00f3c0] text-[#00f3c0] rounded-2xl font-medium hover:text-black hover:bg-[#00f3c0] transition duration-300">
+                            Déposer une création
+                            <i class="fas fa-arrow-right mr-2"></i>
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <section class="w-full items-center justify-center flex py-16">
+        <div class="w-11/12 xl:w-10/12 mx-auto h-auto">
+            <div class="flex justify-between items-center mb-6 border-b border-gray-900 pb-7">
+                <h2 class="md:text-4xl text-3xl font-bold text-[#00f3c0]" data-aos="fade-down" data-aos-delay="100">Les
+                    polices disponibles</h2>
+                <a href="polices.html" type="button"
+                    class="hidden lg:flex py-2 px-4 rounded-2xl font-semibold text-base text-black bg-[#00f3c0] hover:bg-[#00e0b0] transition flex items-center gap-2">
+                    <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 650">
+                        <path d="M607.3,642.7a25,25,0,0,0,35.4-35.4ZM485.2,520.5,607.3,642.7l35.4-35.4L520.5,485.2Z">
+                        </path>
+                        <path
+                            d="M35.5,384.4l24.4-5.7Zm0-181.9,24.4,5.7Zm515.8,0,24.4-5.7Zm0,181.9L527,378.7ZM384.4,551.3,378.7,527Zm-181.9,0-5.7,24.4Zm0-515.8-5.7-24.3Zm181.9,0,5.7-24.3ZM59.9,378.7a372,372,0,0,1,0-170.5L11.2,196.8a423.5,423.5,0,0,0,0,193.3ZM527,208.2a374.8,374.8,0,0,1,0,170.5l48.7,11.4a423.5,423.5,0,0,0,0-193.3ZM378.7,527a374.8,374.8,0,0,1-170.5,0l-11.4,48.7a423.5,423.5,0,0,0,193.3,0ZM208.2,59.9a372,372,0,0,1,170.5,0l11.4-48.7a423.5,423.5,0,0,0-193.3,0Zm0,467.1A199.1,199.1,0,0,1,59.9,378.7L11.2,390.1A249.2,249.2,0,0,0,196.8,575.7Zm181.9,48.7A249.3,249.3,0,0,0,575.7,390.1L527,378.7A199.4,199.4,0,0,1,378.7,527ZM378.7,59.9A199.1,199.1,0,0,1,527,208.2l48.7-11.4A249.2,249.2,0,0,0,390.1,11.2ZM196.8,11.2A249,249,0,0,0,11.2,196.8l48.7,11.4A198.8,198.8,0,0,1,208.2,59.9Z">
+                        </path>
+                    </svg>
+                    Tout parcourir
+                </a>
+
+                <a href="polices.html" type="button"
+                    class="lg:hidden py-2 px-2 rounded-2xl font-semibold text-base text-black bg-[#00f3c0] hover:bg-[#00e0b0] transition flex items-center gap-2">
+                    <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 650">
+                        <path d="M607.3,642.7a25,25,0,0,0,35.4-35.4ZM485.2,520.5,607.3,642.7l35.4-35.4L520.5,485.2Z">
+                        </path>
+                        <path
+                            d="M35.5,384.4l24.4-5.7Zm0-181.9,24.4,5.7Zm515.8,0,24.4-5.7Zm0,181.9L527,378.7ZM384.4,551.3,378.7,527Zm-181.9,0-5.7,24.4Zm0-515.8-5.7-24.3Zm181.9,0,5.7-24.3ZM59.9,378.7a372,372,0,0,1,0-170.5L11.2,196.8a423.5,423.5,0,0,0,0,193.3ZM527,208.2a374.8,374.8,0,0,1,0,170.5l48.7,11.4a423.5,423.5,0,0,0,0-193.3ZM378.7,527a374.8,374.8,0,0,1-170.5,0l-11.4,48.7a423.5,423.5,0,0,0,193.3,0ZM208.2,59.9a372,372,0,0,1,170.5,0l11.4-48.7a423.5,423.5,0,0,0-193.3,0Zm0,467.1A199.1,199.1,0,0,1,59.9,378.7L11.2,390.1A249.2,249.2,0,0,0,196.8,575.7Zm181.9,48.7A249.3,249.3,0,0,0,575.7,390.1L527,378.7A199.4,199.4,0,0,1,378.7,527ZM378.7,59.9A199.1,199.1,0,0,1,527,208.2l48.7-11.4A249.2,249.2,0,0,0,390.1,11.2ZM196.8,11.2A249,249,0,0,0,11.2,196.8l48.7,11.4A198.8,198.8,0,0,1,208.2,59.9Z">
+                        </path>
+                    </svg>
+                </a>
+            </div>
+            <div class="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-4 sm:gap-6">
+
+                <div
+                    class="w-full h-auto border border-gray-900 rounded-2xl p-3 hover:border-2 hover:border-[#00f3c0] transition duration-300">
+                    <div class="w-full h-10 flex items-center justify-between mb-2">
+                        <span class="text-base text-[#00f3c0]">Bricolage Grotesque</span>
+                        <span class="px-2 py-1 bg-blue-600/20 text-blue-400 rounded-full text-xs font-semibold">
+                            Contributeur
+                        </span>
+                    </div>
+                    <div class="w-full flex items-center gap-2 mb-3">
+                        <div class="w-6 h-6 bg-gray-700 rounded-full flex items-center justify-center">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" class="text-[#00f3c0]">
+                                <path
+                                    d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                            </svg>
+                        </div>
+                        <span class="text-xs text-gray-300">par <span class="text-[#00f3c0]">Romarick
+                                Tolofon</span></span>
+                        <span class="text-xs text-gray-500">15 déc. 2024</span>
+
+                    </div>
+
+                    <div class="w-full h-32 bg-gray-900 rounded-2xl flex flex-col items-center justify-center mb-4 p-4">
+                        <p class="text-xl text-white mb-3 text-center"
+                            style="font-family: 'Bricolage Grotesque', sans-serif;">
+                            La simplicité est la sophistication suprême
+                        </p>
+                        <p class="text-sm text-gray-300" style="font-family: 'Playfair Display', serif;">
+                            Aa Bb Cc Dd Ee Ff
+                        </p>
+                    </div>
+                    <div class="space-y-2 mb-3">
+                        <!-- Bouton CDN -->
+                        <button
+                            class="w-full flex items-center justify-center text-black bg-[#00f3c0] hover:bg-[#00d4a8] text-sm gap-2 py-2 rounded-xl transition duration-200">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                <path
+                                    d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z" />
+                                <path
+                                    d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z" />
+                            </svg>
+                            Copier le CDN
+                        </button>
+                        <!-- Bouton Téléchargement -->
+                        <button
+                            class="w-full flex items-center justify-center text-[#00f3c0] border border-[#00f3c0] hover:bg-[#00f3c0] hover:text-black text-sm gap-2 py-2 rounded-xl transition duration-200">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                <path
+                                    d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z" />
+                                <path
+                                    d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z" />
+                            </svg>
+                            Télécharger ZIP
+                        </button>
+                    </div>
+                    <div class="w-full flex items-center justify-between">
+                        <h3 class="text-[#00f3c0] text-lg">Gratuit</h3>
+                        <span
+                            class="text-[#00f3c0] border border-[#00f3c0] px-3 py-1 rounded-xl text-sm flex items-center justify-center gap-2">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20 2H8a2 2 0 0 0-2 2v2h2V4h12v12h-2v2h2a2 2 0 0 0 2-2V4a2 2 0 
+                                   0 0-2-2Zm-6 6H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 
+                                   0 2-2v-8a2 2 0 0 0-2-2Zm0 10H4v-8h10v8Z" />
+                            </svg>
+                            <span>Google Fonts</span>
+                        </span>
+
+                    </div>
+                </div>
+
+                <div
+                    class="w-full h-auto border border-gray-900 rounded-2xl p-3 hover:border-2 hover:border-[#00f3c0] transition duration-300">
+                    <div class="w-full h-10 flex items-center justify-between mb-2">
+                        <span class="text-ba text-[#00f3c0]">Syne</span>
+                    </div>
+                    <div class="w-full flex items-center gap-2 mb-3">
+                        <div class="w-6 h-6 bg-gray-700 rounded-full flex items-center justify-center">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" class="text-[#00f3c0]">
+                                <path
+                                    d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                            </svg>
+                        </div>
+                        <span class="text-xs text-gray-300">par <span class="text-[#00f3c0]">Romarick
+                                Tolofon</span></span>
+                        <span class="text-xs text-gray-500">15 déc. 2024</span>
+                    </div>
+                    <div class="w-full h-32 bg-gray-900 rounded-2xl flex flex-col items-center justify-center mb-4 p-4">
+                        <p class="text-xl text-white mb-3 text-center" style="font-family: 'Syne', sans-serif;">
+                            L'innovation distingue un leader d'un suiveur
+                        </p>
+                        <p class="text-sm text-gray-300" style="font-family: 'Syne', sans-serif;">
+                            Aa Bb Cc Dd Ee Ff
+                        </p>
+                    </div>
+                    <div class="space-y-2 mb-3">
+                        <!-- Bouton CDN -->
+                        <button
+                            class="w-full flex items-center justify-center text-black bg-[#00f3c0] hover:bg-[#00d4a8] text-sm gap-2 py-2 rounded-xl transition duration-200">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                <path
+                                    d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z" />
+                                <path
+                                    d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z" />
+                            </svg>
+                            Copier le CDN
+                        </button>
+                        <!-- Bouton Téléchargement -->
+                        <button
+                            class="w-full flex items-center justify-center text-[#00f3c0] border border-[#00f3c0] hover:bg-[#00f3c0] hover:text-black text-sm gap-2 py-2 rounded-xl transition duration-200">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                <path
+                                    d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z" />
+                                <path
+                                    d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z" />
+                            </svg>
+                            Télécharger ZIP
+                        </button>
+                    </div>
+                    <div class="w-full flex items-center justify-between">
+                        <h3 class="text-[#00f3c0] text-lg">Gratuit</h3>
+                        <span
+                            class="text-[#00f3c0] border border-[#00f3c0] px-3 py-1 rounded-xl text-sm flex items-center justify-center gap-2">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M4 7h2l2 5 2-5h2v10h-2V11l-2 5H8l-2-5v6H4V7zm12 0h4a2 2 0 0 1 
+                                 2 2v6a2 2 0 0 1-2 2h-4V7zm2 2v6h2V9h-2z" />
+                            </svg>
+                            <span>Myfonts</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div
+                    class="w-full h-auto border border-gray-900 rounded-2xl p-3 hover:border-2 hover:border-[#00f3c0] transition duration-300">
+                    <div class="w-full h-10 flex items-center justify-between mb-2">
+                        <span class="text-ba text-[#00f3c0]">Montserrat</span>
+                        <div class="flex items-center gap-3 text-sm">
+                            <button
+                                class="text-gray-400 hover:text-[#00f3c0] transition flex items-center justify-center gap-2">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M16.5 3c-1.74 0-3.41.81-4.5 2.09C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.42 2 8.5c0 3.78 3.4 6.86 8.55 11.54L12 21.35l1.45-1.32C18.6 15.36 22 12.28 22 8.5 22 5.42 19.58 3 16.5 3zm-4.4 15.55l-.1.1-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5c2 0 3.5 1.5 3.5 3.5 0 2.89-3.14 5.74-7.9 10.05z" />
+                                </svg>
+                                <span>400</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="w-full flex items-center gap-2 mb-3">
+                        <div class="w-6 h-6 bg-gray-700 rounded-full flex items-center justify-center">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" class="text-[#00f3c0]">
+                                <path
+                                    d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                            </svg>
+                        </div>
+                        <span class="text-xs text-gray-300">par <a href="profile/romarick/232422"
+                                class="text-[#00f3c0]">Romarick
+                                Tolofon</a></span>
+                        <span class="text-xs text-gray-500">15 déc. 2024</span>
+                    </div>
+                    <div class="w-full h-32 bg-gray-900 rounded-2xl flex flex-col items-center justify-center mb-4 p-4">
+                        <p class="text-xl text-white mb-3 text-center" style="font-family: 'Montserrat', sans-serif;">
+                            Chaque police raconte une histoire différente
+                        </p>
+                        <p class="text-sm text-gray-300" style="font-family: 'Montserrat', sans-serif;">
+                            Aa Bb Cc Dd Ee Ff
+                        </p>
+                    </div>
+                    <div class="space-y-2 mb-3">
+                        <!-- Bouton CDN -->
+                        <button
+                            class="w-full flex items-center justify-center text-black bg-[#00f3c0] hover:bg-[#00d4a8] text-sm gap-2 py-2 rounded-xl transition duration-200">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                <path
+                                    d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z" />
+                                <path
+                                    d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z" />
+                            </svg>
+                            Copier le CDN
+                        </button>
+                        <!-- Bouton Téléchargement -->
+                        <button
+                            class="w-full flex items-center justify-center text-[#00f3c0] border border-[#00f3c0] hover:bg-[#00f3c0] hover:text-black text-sm gap-2 py-2 rounded-xl transition duration-200">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                <path
+                                    d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z" />
+                                <path
+                                    d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z" />
+                            </svg>
+                            Télécharger ZIP
+                        </button>
+                    </div>
+                    <div class="w-full flex items-center justify-between">
+                        <div class="flex items-center justify-cente gap-5">
+                            <h3 class="text-[#00f3c0] text-lg">300$</h3>
+                            <span class="text-white w-full h-auto">
+                                <del>4300$</del>
+                            </span>
+                        </div>
+                        <span class="flex items-center gap-1 text-[#00f3c0] rounded-xl text-sm gap-2">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                <path
+                                    d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z" />
+                                <path
+                                    d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z" />
+                            </svg>
+                            0
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <section
+        class="bg-[#00f3c0] w-full max-w-6xl py-14 mt-10 flex-col items-center justify-center rounded-2xl mx-auto shadow-2xl">
+        <div class="text-center max-w-4xl mx-auto px-4">
+            <h1 class="text-2xl md:text-3xl font-bold text-center text-black mb-4 title-gradient" data-aos="fade-down"
+                data-aos-delay="100">
+                Vous avez une création de police à partager ?
+            </h1>
+            <p class="text-base md:text-lg text-black max-w-2xl mx-auto mt-2">
+                Rejoignez notre communauté de créateurs et contribuez à enrichir notre bibliothèque de polices
+                uniques. Que vous soyez un designer professionnel ou un passionné de typographie, votre talent
+                mérite d'être partagé avec le monde.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 items-center justify-center mt-10">
+                <a href="submit-font.html"
+                    class="px-6 py-3 bg-black text-white rounded-2xl font-semibold hover:bg-gray-800 transition duration-300"
+                    data-aos="fade-up" data-aos-delay="200">
+                    Soumettre une police
+                </a>
+                <a href="contact.html"
+                    class="px-6 py-3 bg-white text-black rounded-2xl font-semibold hover:bg-gray-200 transition duration-300"
+                    data-aos="fade-up" data-aos-delay="300">
+                    Contactez-nous
+                </a>
+            </div>
+    </section>
+
+    <footer class="w-full items-center justify-center flex mt-10 py-12">
+        <section class="w-10/12"></section>
+    </footer>
+
+
+    <a href="https://wa.me/VOTRE_NUMERO" target="_blank"
+        class="text-black fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#00f3c0] hover:bg rounded-full flex items-center justify-center shadow-lg transition-all duration-300 animate-bounce">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8">
+            <path d="M20.52 3.48A11.36 11.36 0 0 0 12.06.5C6.21.5 1.5 5.21 1.5 11.06c0 1.95.51 3.84 1.48 5.5L.5 23.5l7.14-2.22a11.54 11.54 0 0 0 4.42.88h.01c5.85 0 10.56-4.71 10.56-10.56 0-2.82-1.1-5.48-3.09-7.62Zm-8.46 16.04h-.01a9.18 9.18 0 0 1-4.69-1.28l-.34-.2-4.24 1.32 1.42-4.13-.22-.35a9.12 9.12 0 0 1-1.39-4.7c0-5.03 4.09-9.12 9.12-9.12 2.43 0 4.72.95 6.43 2.67a9.06 9.06 0 0 1-6.3 15.58Zm5.2-7.11c-.28-.14-1.65-.81-1.9-.9-.25-.09-.43-.14-.61.14-.18.28-.7.9-.86 1.08-.16.18-.32.2-.6.07-.28-.14-1.18-.44-2.25-1.39-.83-.74-1.39-1.65-1.55-1.93-.16-.28-.02-.43.12-.57.12-.12.28-.32.42-.48a1.72 1.72 0 0 0 .28-.47c.09-.16.05-.3-.02-.
+43-.07-.14-.61-1.48-.84-2.03-.22-.55-.45-.48-.61-.49-.16 0-.34-.02-.52-.02s-.43.07-.66.32c-.25.28-.95.93-.95 2.27s.98 2.64 1.12 2.82c.14.18 1.94 2.96 4.7
+    4.15 2.76 1.2 2.76.88 3.25 .82.49-.07 1.65-.67 1.88-1.32.23-.65.23-1.21.16-1.32-.07-.11-.25-.18-.53-.32Z" />
+        </svg>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000, // Durée des animations (correspond à vos data-aos-duration)
+            once: true // Les animations ne se jouent qu'une fois
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rofront | Soumettre et vendre vos polices</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href='https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&display=swap'
+        rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap'
+        rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<style>
+    p,
+    li,
+    a,
+    body {
+        font-family: 'Inter', sans-serif;
+    }
+
+
+    h1,
+    h2,
+    h3,
+    .brand {
+        font-family: 'Bricolage Grotesque', sans-serif;
+    }
+
+
+
+    .float-element {
+        animation: float 6s ease-in-out infinite;
+    }
+
+    @keyframes float {
+
+        0%,
+        100% {
+            transform: translateY(5px);
+        }
+
+        50% {
+            transform: translateY(-20px);
+        }
+    }
+</style>
+
+<body class="bg-[#0a0f15]">
+
+
+    <nav class="w-full h-16 xl:h-20 border-b border-gray-900 flex items-center justify-center">
+        <div class=" w-11/12 h-10 flex justify-between items-center gap-5">
+            <div class="w-1/6 h-full flex justify-between items-center">
+                <a href="" class="text-[#00f3c0] text-3xl flex items-center font-bold brand">Rofront</a>
+            </div>
+
+            <div class="hidden lg:flex w-2/4 text-center h-full flex justify-start items-center gap-5 relative">
+                <ul class="flex items-center justify-end text-white text-base gap-7 w-full">
+                    <li><a class="hover:text-[#00f3c0] transition duration-300" href="index.html">Acceuil</a></li>
+                    <li><a class="hover:text-[#00f3c0] transition duration-300" href="soummettre.html">Soummettre</a>
+                    </li>
+                    <li><a class="hover:text-[#00f3c0] transition duration-300" href="polices.html">Polices</a></li>
+                    <li><a class="hover:text-[#00f3c0] transition duration-300" href="blog.html">Blog</a></li>
+                    <li><a class="hover:text-[#00f3c0] transition duration-300" href="outils.html">Outils</a></li>
+                </ul>
+            </div>
+            <div class="hidden lg:flex w-1/4 h-full flex justify-center gap-6 items-center">
+                <ul class="text-white text-base">
+                    <li><a class="hover:text-[#00f3c0] transition duration-300" href="register.html">Incription</a></li>
+                </ul>
+                <a href="login.html" type="button"
+                    class="py-2 px-6 rounded-2xl text-base text-[#00f3c0] border border-[#00f3c0] flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 25 24"
+                        transform="rotate(0 0 0)">
+                        <path fill="currentColor" clip-rule="evenodd"
+                            d="M12.0233 2C9.62385 2 7.67871 3.94514 7.67871 6.34459C7.67871 8.74404 9.62385 10.6892 12.0233 10.6892C14.4228 10.6892 16.3679 8.74404 16.3679 6.34459C16.3679 3.94514 14.4228 2 12.0233 2ZM9.17871 6.34459C9.17871 4.77357 10.4523 3.5 12.0233 3.5C13.5943 3.5 14.8679 4.77357 14.8679 6.34459C14.8679 7.91562 13.5943 9.18918 12.0233 9.18918C10.4523 9.18918 9.17871 7.91562 9.17871 6.34459Z">
+                        </path>
+                        <path fill="currentColor"
+                            d="M9.02344 12.1895C6.12394 12.1895 3.77344 14.54 3.77344 17.4395V19.4395C3.77344 19.8537 4.10922 20.1895 4.52344 20.1895C4.93765 20.1895 5.27344 19.8537 5.27344 19.4395V17.4395C5.27344 15.3684 6.95237 13.6895 9.02344 13.6895H15.0234C17.0945 13.6895 18.7734 15.3684 18.7734 17.4395V19.4395C18.7734 19.8537 19.1092 20.1895 19.5234 20.1895C19.9377 20.1895 20.2734 19.8537 20.2734 19.4395V17.4395C20.2734 14.54 17.9229 12.1895 15.0234 12.1895H9.02344Z">
+                        </path>
+                    </svg>
+                    Compte
+                </a>
+            </div>
+            <div class="lg:hidden flex w-auto justify-end items-center text-white">
+                <a href="auth" type="button"
+                    class="py-1 px-4 rounded-2xl text-base text-[#00f3c0] flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" viewBox="0 0 25 24"
+                        transform="rotate(0 0 0)">
+                        <path fill="currentColor" clip-rule="evenodd"
+                            d="M12.0233 2C9.62385 2 7.67871 3.94514 7.67871 6.34459C7.67871 8.74404 9.62385 10.6892 12.0233 10.6892C14.4228 10.6892 16.3679 8.74404 16.3679 6.34459C16.3679 3.94514 14.4228 2 12.0233 2ZM9.17871 6.34459C9.17871 4.77357 10.4523 3.5 12.0233 3.5C13.5943 3.5 14.8679 4.77357 14.8679 6.34459C14.8679 7.91562 13.5943 9.18918 12.0233 9.18918C10.4523 9.18918 9.17871 7.91562 9.17871 6.34459Z">
+                        </path>
+                        <path fill="currentColor"
+                            d="M9.02344 12.1895C6.12394 12.1895 3.77344 14.54 3.77344 17.4395V19.4395C3.77344 19.8537 4.10922 20.1895 4.52344 20.1895C4.93765 20.1895 5.27344 19.8537 5.27344 19.4395V17.4395C5.27344 15.3684 6.95237 13.6895 9.02344 13.6895H15.0234C17.0945 13.6895 18.7734 15.3684 18.7734 17.4395V19.4395C18.7734 19.8537 19.1092 20.1895 19.5234 20.1895C19.9377 20.1895 20.2734 19.8537 20.2734 19.4395V17.4395C20.2734 14.54 17.9229 12.1895 15.0234 12.1895H9.02344Z">
+                        </path>
+                    </svg>
+                </a>
+                <button class="p-2 flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 639.9 639.9"
+                        class="w-6 h-6 text-white  hover:text-[#00f3c0] transition duration-30">
+                        <path fill="currentColor"
+                            d="M136.6,273.2a208.9,208.9,0,0,1-47.9-5.5A111.6,111.6,0,0,1,5.5,184.5a212.3,212.3,0,0,1,0-95.8A112,112,0,0,1,88.7,5.5a212.3,212.3,0,0,1,95.8,0,111.6,111.6,0,0,1,83.2,83.2,209.5,209.5,0,0,1,0,95.8,111.2,111.2,0,0,1-83.2,83.2A208.3,208.3,0,0,1,136.6,273.2ZM29.9,94.4l24.3,5.7a160.7,160.7,0,0,0,0,73A61.1,61.1,0,0,0,100.1,219a160.7,160.7,0,0,0,73,0A60.8,60.8,0,0,0,219,173.1a160.7,160.7,0,0,0,0-73,61.1,61.1,0,0,0-45.9-45.9,160.7,160.7,0,0,0-73,0,61.4,61.4,0,0,0-45.9,45.9Z">
+                        </path>
+                        <path fill="currentColor"
+                            d="M136.6,639.9a208.9,208.9,0,0,1-47.9-5.5A112,112,0,0,1,5.5,551.2a212.3,212.3,0,0,1,0-95.8,111.6,111.6,0,0,1,83.2-83.2,209.5,209.5,0,0,1,95.8,0,111.2,111.2,0,0,1,83.2,83.2,209.5,209.5,0,0,1,0,95.8,111.6,111.6,0,0,1-83.2,83.2A208.3,208.3,0,0,1,136.6,639.9Z">
+                        </path>
+                        <path fill="currentColor"
+                            d="M503.3,273.2a208.3,208.3,0,0,1-47.9-5.5,111.2,111.2,0,0,1-83.2-83.2,209.5,209.5,0,0,1,0-95.8h0A111.6,111.6,0,0,1,455.4,5.5a212.3,212.3,0,0,1,95.8,0,112,112,0,0,1,83.2,83.2,212.3,212.3,0,0,1,0,95.8,111.6,111.6,0,0,1-83.2,83.2A208.9,208.9,0,0,1,503.3,273.2Z">
+                        </path>
+                        <path fill="currentColor"
+                            d="M503.3,639.9a208.3,208.3,0,0,1-47.9-5.5,111.6,111.6,0,0,1-83.2-83.2,209.5,209.5,0,0,1,0-95.8h0a111.2,111.2,0,0,1,83.2-83.2,209.5,209.5,0,0,1,95.8,0,111.6,111.6,0,0,1,83.2,83.2,212.3,212.3,0,0,1,0,95.8,112,112,0,0,1-83.2,83.2A208.9,208.9,0,0,1,503.3,639.9Z">
+                        </path>
+                    </svg>
+                </button>
+            </div>
+
+        </div>
+    </nav>
+
+    <section class="w-full max-w-6xl py-14 mt-10 bg-gradient-to-br from-[#00f3c0]/20 to-transparent flex-col items-center justify-center rounded-2xl mx-auto shadow-2xl">
+        <div class="text-center max-w-4xl mx-auto px-4">
+            <h1 class="text-3xl md:text-5xl font-bold text-center text-white mb-4 title-gradient" data-aos="fade-down" data-aos-delay="100">
+               Soumettre, partagez une police.
+            </h1>
+            <p class="text-sm md:text-lg text-gray-400 max-w-2xl mx-auto mt-3 md:mt-6">
+               Proposez une police à ajouter à notre collection. Après validation, elle sera visible par tous.
+            </p>
+        </div>
+    </section>
+
+    <section class="w-full h-auto items-center justify-center flex mt-16">
+        <div class="w-full lg:w-11/12 xl:w-9/12 h-auto bg-gray-900 lg:rounded-2xl border-t-4 border-[#00f3c0] shadow-2xl flex items-center justify-center">
+            <form action="" class="w-full h-auto lg:p-10 p-5">
+                <div class="flex-col flex items-start justify-center gap-5">
+                    <label for="name" class="text-xl lg:text-2xl text-[#00f3c0]">Q1. Quelle est le nom de la police ?</label>
+                    <div class="w-full">
+                        <input type="text" name="" id="" class="w-full bg-transparent rounded-2xl py-3 px-5 border outline-none border-gray-700 text-gray text-gray-400"
+                            placeholder=">_Bricolage Grotesque">
+                    </div>
+                    <div class="w-full px-5 py-2 h-auto bg-gray-800 rounded-tl-xl rounded-br-xl">
+                        <span class="text-white">
+                            Cette information est essentielle pour verifier si cette polices est deja soummis et
+                            d'autres informations relative a celle-ci.
+                        </span>
+                    </div>
+                </div>
+
+                <div class="flex-col flex items-start justify-center gap-5 mt-4">
+                    <label for="name" class="text-xl lg:text-2xl text-[#00f3c0]">Q2. Quel est le lien CDN officiel de la police ?</label>
+                    <div class="w-full">
+                        <input type="text" name="" id="" class="w-full bg-transparent rounded-2xl py-3 px-5 border outline-none border-gray-700 text-gray text-gray-400"
+                            placeholder=">_https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+                    </div>
+                    <div class="w-full px-5 py-2 h-auto bg-gray-800 rounded-tl-xl rounded-br-xl">
+                        <span class="text-white">
+                            Ce lien nous permet d'identifier la police et de vérifier son authenticité (Google Fonts, Fontshare, CDN officiel du créateur, etc.).
+                        </span>
+                    </div>
+                </div>
+
+                <div class="flex-col flex items-start justify-center gap-5 mt-4">
+                    <label for="name" class="text-xl lg:text-2xl text-[#00f3c0]">Q3. Quelle est la règle CSS à utiliser avec cette police ?</label>
+                    <div class="w-full">
+                        <input type="text" name="" id="" class="w-full bg-transparent rounded-2xl py-3 px-5 border outline-none border-gray-700 text-gray text-gray-400"
+                            placeholder=">_font-family: 'Inter', sans-serif;">
+                    </div>
+                    <div class="w-full px-5 py-2 h-auto bg-gray-800 rounded-tl-xl rounded-br-xl">
+                        <span class="text-white">
+                            Cela nous permet d’afficher un aperçu correct et de confirmer la structure de la famille typographique.
+                        </span>
+                    </div>
+                </div>
+
+                <div class="flex-col flex items-start justify-center gap-5 mt-4">
+                    <label for="name" class="text-xl lg:text-2xl text-[#00f3c0]">Q4. Quelle est la source officielle de cette police ?</label>
+                    <div class="w-full">
+                        <input type="text" name="" id="" class="w-full bg-transparent rounded-2xl py-3 px-5 border outline-none border-gray-700 text-gray text-gray-400"
+                            placeholder=">_Google Fonts, Fontshare, GitHub, Dafont, Adobe Fonts…">
+                    </div>
+                    <div class="w-full px-5 py-2 h-auto bg-gray-800 rounded-tl-xl rounded-br-xl">
+                        <span class="text-white">
+                          Indiquez la plateforme ou le site officiel où la police est publiée nous permet de vérifier.
+                        </span>
+                    </div>
+                </div>
+
+                <div class="flex-col flex items-start justify-center gap-5 mt-4">
+                    <label for="name" class="text-xl lg:text-2xl text-[#00f3c0]">Q5. Text pour illustrez la police</label>
+                    <div class="w-full">
+                        <input type="text" name="" id="" class="w-full bg-transparent rounded-2xl py-3 px-5 border outline-none border-gray-700 text-gray text-gray-400"
+                            placeholder=">_Chaque police raconte une histoire différente">
+                    </div>
+                    <div class="w-full px-5 py-2 h-auto bg-gray-800 rounded-tl-xl rounded-br-xl">
+                        <span class="text-white">
+                            Ce texte sera utilisé pour afficher un aperçu de la police soumise.
+                        </span>
+                    </div>
+                </div>
+
+                 <div class="flex-col flex items-start justify-center gap-5 mt-4">
+                    <label for="name" class="text-xl lg:text-2xl text-[#00f3c0]">Q6. Pourquoi recommandez-vous cette police aux utilisateurs ?</label>
+                    <div class="w-full">
+                        <input type="text" name="" id="" class="w-full bg-transparent rounded-2xl py-3 px-5 border outline-none border-gray-700 text-gray text-gray-400"
+                            placeholder=">_Cette polices est unique pour les grands titre et plus commerciale">
+                    </div>
+                    <div class="w-full px-5 py-2 h-auto bg-gray-800 rounded-tl-xl rounded-br-xl">
+                        <span class="text-white">
+                           Cela nous aide à comprendre la valeur ajoutée de la police et sa pertinence pour la communauté.
+                        </span>
+                    </div>
+                </div>
+
+                <div class="flex-col flex items-start justify-center gap-5 mt-4">
+                    <label for="name" class="text-xl lg:text-2xl text-[#00f3c0]">Q7. Type de licence</label>
+                    <div class="w-full">
+                        <select name="" id="" class="w-full bg-transparent rounded-2xl py-4 px-5 border outline-none border-gray-700 text-gray text-gray-400">
+                            <option value="" disabled selected>-- Sélectionnez une option --</option>
+                            <option value="Libre (OFL / SIL / Open Source)">Libre (OFL / SIL / Open Source)</option>
+                            <option value="Gratuit_mais_non_libre">Gratuit mais non libre</option>
+                            <option value="Usage_personnel_uniquement">Usage personnel uniquement</option>
+                            <option value="Usage_commercial_autorisé">Usage commercial autorisé</option>
+                            <option value="don't_no">Je ne sais pas</option>
+                        </select>
+                    </div>
+                    <div class="w-full px-5 py-2 h-auto bg-gray-800 rounded-tl-xl rounded-br-xl">
+                        <span class="text-white">
+                         Important : Cela nous permet de vérifier si la police peut légalement être publiée sur notre plateforme.
+                        </span>
+                    </div>
+                </div>
+
+                <div class="flex-col flex items-start justify-center gap-5 mt-4">
+                    <label for="name" class="text-xl lg:text-2xl text-[#00f3c0]">Q8. Lien vers la licence officielle ou la page de téléchargement</label>
+                    <div class="w-full">
+                        <input type="text" name="" id="" class="w-full bg-transparent rounded-2xl py-3 px-5 border outline-none border-gray-700 text-gray text-gray-400"
+                            placeholder=">_https://opensource.org/licenses/OFL-1.1">
+                    </div>
+                    <div class="w-full px-5 py-2 h-auto bg-gray-800 rounded-tl-xl rounded-br-xl">
+                        <span class="text-white">
+                          Cette information est nécessaire pour valider l’origine et les droits d’utilisation de la police.
+                        </span>
+                    </div>
+                </div>
+
+                <div class="flex-col flex items-start justify-center gap-5 mt-4">
+                    <label for="name" class="text-xl lg:text-2xl text-[#00f3c0]">Q9. Quel est votre nom et Prénom ?</label>
+                    <div class="w-full">
+                        <input type="text" name="" id="" class="w-full bg-transparent rounded-2xl py-3 px-5 border outline-none border-gray-700 text-gray text-gray-400"
+                            placeholder=">_Tolofon Romarick">
+                    </div>
+                    <div class="w-full px-5 py-2 h-auto bg-gray-800 rounded-tl-xl rounded-br-xl">
+                        <span class="text-white">
+                            Cette information nous permet de vous identifier en tant que contributeur de la police.
+                        </span>
+                    </div>
+                </div>
+
+                <div class="flex-col flex items-start justify-center gap-5 mt-4">
+                    <label for="name" class="text-xl lg:text-2xl text-[#00f3c0]">Q10. Quel est votre adresse email ?</label>
+                    <div class="w-full">
+                        <input type="text" name="" id="" class="w-full bg-transparent rounded-2xl py-3 px-5 border outline-none border-gray-700 text-gray text-gray-400"
+                            placeholder=">_tolofonromarick@domain.com">
+                    </div>
+                    <div class="w-full px-5 py-2 h-auto bg-gray-800 rounded-tl-xl rounded-br-xl">
+                        <span class="text-white">
+                            cette information nous permet de vous envoyer les informations sur l'état de votre soumission.
+                        </span>
+                    </div>
+                </div>
+
+                <div class="flex-col flex items-start justify-center gap-5 mt-4">
+                    <label for="name" class="text-xl lg:text-2xl text-[#00f3c0]">Q11. Quel est votre numéro de téléphone(WhatsApp) ?</label>
+                    <div class="w-full">
+                        <input type="text" name="" id="" class="w-full bg-transparent rounded-2xl py-3 px-5 border outline-none border-gray-700 text-gray text-gray-400"
+                            placeholder=">_01xxxxxxxx">
+                    </div>
+                    <div class="w-full px-5 py-2 h-auto bg-gray-800 rounded-tl-xl rounded-br-xl">
+                        <span class="text-white">
+                            Votre numéro de téléphone nous permet de vous contacter si nécessaire.
+                        </span>
+                    </div>
+                </div>
+                <div class="w-full items-center justify-start mt-4 flex gap-2">
+                    <input type="checkbox" name="" id="" class="w-4 h-4 accent-[#00f3c0]">
+                    <span class="text-gray-400 text-sm">
+                        J'accepte les <a href="" class="underline">Conditions d'utilisation</a> et la <a href="" class="underline">Politique de confidentialité</a>
+                    </span>
+                </div>
+
+                <div class="w-full h-auto mt-8 items-center justify-center flex">
+                    <button class="w-full h-auto py-3 bg-[#00f3c0] text-black rounded-lg hover:bg-[#00e0b0] text-lg">Soummettre maintenant</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000, // Durée des animations (correspond à vos data-aos-duration)
+            once: true // Les animations ne se jouent qu'une fois
+        });
+    </script>
+</body>
+
+</html>
